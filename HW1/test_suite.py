@@ -853,7 +853,7 @@ def parser(generate):
         result.add_argument("--update", action="store_true", help="Explicitly replace selected existing references")
         result.add_argument("--label", default="maintainer build", help="Public label recorded with the binary hash")
     else:
-        result.add_argument("--solution", type=Path, default=ROOT.parent / "HW1" / "skeleton_smash",
+        result.add_argument("--solution", type=Path, default=ROOT.parent.parent / "HW1" / "skeleton_smash",
                             help="Source directory containing the solution Makefile")
     return result
 

@@ -1,4 +1,4 @@
 * text=auto eol=lf
 *.bin -text
-tests/**/input.txt -whitespace
-tests/**/expected/** -text -whitespace
+HW1/tests/**/input.txt -whitespace
+HW1/tests/**/expected/** -text -whitespace

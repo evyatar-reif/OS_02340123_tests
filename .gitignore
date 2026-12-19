@@ -4,3 +4,6 @@ results/
 .expected-*/
 .venv/
 .DS_Store
+/HW2/tests/*.out
+/HW2/tests/*.log
+/HW2/tests/grade.txt
